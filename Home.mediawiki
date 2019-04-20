@@ -2,6 +2,7 @@ Selamat datang di wiki dokumentasi linux
 
 == Sistem Operasi ==
 == Sistem Administrasi dan konfigurasi ==
+* [[user]]
 == Hardware ==
 == Networking ==
 == Aplikasi / GUI / Multimedia ==
